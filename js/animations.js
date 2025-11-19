@@ -145,7 +145,7 @@ class Animations {
       "Full Stack Developer",
       ".NET Developer",
       "Cloud Architect",
-      "Enterprise Solutions Architect"
+      "Enterprise Solutions Architect",
     ];
 
     // Clear any existing content

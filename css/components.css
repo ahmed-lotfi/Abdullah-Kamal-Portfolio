@@ -13,7 +13,7 @@
 }
 
 [data-theme="dark"] .navbar {
-  background: rgba(10, 10, 10, 0.95);
+  background: #0b192c;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
 }
 
@@ -201,7 +201,7 @@
 }
 
 .theme-toggle {
-  background: var(--bg-tertiary);
+  background: var(--gradient-net);
   border: 2px solid var(--border-primary);
   width: 42px;
   height: 42px;
@@ -211,7 +211,7 @@
   justify-content: center;
   cursor: pointer;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  color: var(--text-primary);
+  color: var(--white);
   position: relative;
   overflow: hidden;
   font-size: 1rem;
@@ -239,7 +239,7 @@
 
 .theme-toggle:hover {
   border-color: var(--primary-500);
-  color: var(--primary-500);
+  color: var(--gray-100);
   transform: rotate(360deg) scale(1.1);
   box-shadow: 0 0 15px rgba(168, 85, 247, 0.3);
 }
@@ -1532,6 +1532,9 @@
 .btn-submit {
   position: relative;
   overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .btn-text {
@@ -1579,7 +1582,7 @@
 
 /* Footer */
 .footer {
-  background: var(--bg-inverse);
+  background: #0a0a0a;
   color: var(--text-inverse);
   padding: 3rem 0 1rem;
 }
@@ -1872,6 +1875,10 @@
     text-align: center;
   }
 
+  .hero-badge {
+    margin-top: 2rem;
+  }
+
   .hero-title {
     font-size: 2.5rem;
   }
@@ -1902,6 +1909,10 @@
   .timeline-date {
     left: 30px;
     transform: none;
+  }
+
+  .timeline-icon {
+    margin-top: 1rem;
   }
 
   .projects-grid {

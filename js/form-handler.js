@@ -118,7 +118,6 @@ class FormHandler {
     this.setLoadingState(true);
 
     try {
-      // Simulate form submission (frontend only)
       await this.submitForm();
 
       this.showSuccess();
@@ -133,22 +132,20 @@ class FormHandler {
   }
 
   async submitForm() {
-    const formData = new FormData(this.form);
-    const data = {
-      name: formData.get("name"),
-      email: formData.get("email"),
-      subject: formData.get("subject"),
-      message: formData.get("message"),
-    };
-
-    // Simulate API call - In a real implementation, this would be your backend endpoint
-    return new Promise((resolve) => {
-      setTimeout(() => {
-        console.log("Form data received:", data);
-        console.log("Note: This is a frontend-only implementation. In production, connect to a backend service.");
-        resolve({ success: true, message: "Message sent successfully" });
-      }, 1500);
-    });
+    return emailjs
+      .send("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", {
+        name: this.form.name.value,
+        email: this.form.email.value,
+        subject: this.form.subject.value,
+        message: this.form.message.value,
+      })
+      .then(() => {
+        return { success: true };
+      })
+      .catch((error) => {
+        console.error("EmailJS error:", error);
+        throw new Error("Email failed");
+      });
   }
 
   setLoadingState(isLoading) {
