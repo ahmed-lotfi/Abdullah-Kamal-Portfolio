@@ -1975,3 +1975,75 @@
     justify-content: center;
   }
 }
+
+/* User Profile & Login Styles */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+#userDisplay {
+    display: none; /* Hidden by default */
+    align-items: center;
+    gap: 0.8rem;
+    margin-right: 0.5rem;
+    background: var(--background-light);
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+}
+
+#userImage {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--primary-color);
+}
+
+#userName {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-color);
+    max-width: 150px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#loginBtn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    background: var(--primary-color);
+    color: white;
+}
+
+#loginBtn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+#loginBtn i {
+    font-size: 1rem;
+}
+
+#loginBtn.btn-logout {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+}
+
+#loginBtn.btn-logout:hover {
+    background: var(--error-light);
+    color: var(--error-color);
+    border-color: var(--error-color);
+}
