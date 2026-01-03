@@ -92,6 +92,16 @@
       </ul>
 
       <div class="nav-actions">
+        <!-- User Display -->
+        <div id="userDisplay">
+          <img id="userImage" src="" alt="Profile" />
+          <span id="userName"></span>
+        </div>
+        <!-- Login Button -->
+        <button id="loginBtn" title="Login with Google">
+          <i class="fab fa-google"></i> Login
+        </button>
+
         <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
           <i class="fas fa-moon"></i>
         </button>
@@ -1464,6 +1474,12 @@
   <script src="js/animations.js"></script>
   <script src="js/form-handler.js"></script>
   <script src="js/main.js"></script>
+
+  <!-- Auth Initialization -->
+  <script type="module">
+    import { initAuth } from './js/auth.js';
+    document.addEventListener('DOMContentLoaded', initAuth);
+  </script>
 </body>
 
 </html>
